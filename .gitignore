@@ -1,13 +1,4 @@
-# Environment variables
-.env
-.env.local
-.env*.local
 
-# Virtual environments
-venv_linux/
-venv_windows/
-env/
-venv/
 
 # Python
 __pycache__/
